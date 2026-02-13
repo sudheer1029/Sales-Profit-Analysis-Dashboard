@@ -1,0 +1,50 @@
+# 📊 Sales & Profit Analysis Dashboard
+
+## 🔍 Project Overview
+This project analyzes retail sales and profit performance using Power BI and Python.
+
+## 🛠 Tools Used
+- Power BI
+- Python
+- Pandas
+
+## 📈 Key Insights
+- Sales & Profit Overview
+- Category Performance Analysis
+- Regional Profitability
+- Sales Trends Over Time
+- Geographic Sales Distribution
+
+## 🧹 Data Preparation
+Data cleaning performed using Python:
+- Removed duplicates
+- Handled missing values
+- Standardized column names
+
+## 📷 Dashboard Preview
+![Dashboard Preview](dashboard_preview.png)
+# 📊 Sales & Profit Analysis Dashboard
+
+## 🔍 Project Overview
+This project analyzes retail sales and profit performance using Power BI and Python.
+
+## 🛠 Tools Used
+- Power BI
+- Python
+- Pandas
+
+## 📈 Key Insights
+- Sales & Profit Overview
+- Category Performance Analysis
+- Regional Profitability
+- Sales Trends Over Time
+- Geographic Sales Distribution
+
+## 🧹 Data Preparation
+Data cleaning performed using Python:
+- Removed duplicates
+- Handled missing values
+- Standardized column names
+
+## 📷 Dashboard Preview
+![Dashboard Preview](dashboard_preview.png)
